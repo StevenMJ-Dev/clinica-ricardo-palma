@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/clinica-ricardo-palma/static/css/main.b011ffe0.css",
+    "main.js": "/clinica-ricardo-palma/static/js/main.e1d0e8d9.js",
+    "index.html": "/clinica-ricardo-palma/index.html",
+    "main.b011ffe0.css.map": "/clinica-ricardo-palma/static/css/main.b011ffe0.css.map",
+    "main.e1d0e8d9.js.map": "/clinica-ricardo-palma/static/js/main.e1d0e8d9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b011ffe0.css",
+    "static/js/main.e1d0e8d9.js"
+  ]
+}

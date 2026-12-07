@@ -1,0 +1,685 @@
+
+/* ========================================
+   1. CABECERA GENERAL
+   ======================================== */
+
+.contenedor-header-crp {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 61, 73, 0.05);
+}
+
+.contenedor-header-crp * {
+  box-sizing: border-box;
+}
+
+/* ========================================
+   2. BARRA SUPERIOR
+   ======================================== */
+
+.barra-arriba {
+  background-color: #d6ebec;
+  padding: 5px 24px;
+}
+
+.barra-contenido {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+}
+
+.enlace-emergencias-crp {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  color: #8e2525;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.enlace-emergencias-crp:hover {
+  text-decoration: underline;
+}
+
+.barra-contenido .btn-accesibilidad {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  border: 1px solid #c5dad9;
+  background-color: #ffffff;
+  color: #003d49;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-accesibilidad:hover {
+  background-color: #f4f8f8;
+}
+
+.indicador-contraste {
+  background-color: #e5eeee;
+  color: #003d49;
+  padding: 3px 7px;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.indicador-contraste.activo {
+  background-color: #006b60;
+  color: #ffffff;
+}
+
+/* ========================================
+   3. CABECERA PRINCIPAL
+   ======================================== */
+
+.header-crp {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dce8e8;
+  padding: 0 24px;
+}
+
+.header-contenido {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+/* ========================================
+   4. LOGO
+   ======================================== */
+
+.marca-crp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.logo-crp {
+  width: 210px;
+  height: 72px;
+  object-fit: contain;
+  display: block;
+}
+
+/* ========================================
+   5. BUSCADOR
+   ======================================== */
+
+.buscador-header {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-width: 420px;
+  min-width: 0;
+  min-height: 46px;
+  margin: 0;
+  padding: 3px;
+  background-color: #ffffff;
+  border: 1px solid #aabfc1;
+  border-radius: 25px;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.buscador-header:focus-within {
+  border-color: #006b60;
+  box-shadow: 0 0 0 3px rgba(0, 107, 96, 0.15);
+}
+
+.buscador-header input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border: none;
+  background-color: transparent;
+  outline: none;
+  color: #003d49;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.buscador-header input::placeholder {
+  color: #52696a;
+  opacity: 1;
+}
+
+.btn-buscar-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background-color: #006b60;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-buscar-header:hover {
+  background-color: #003d49;
+}
+
+/* ========================================
+   6. ACCIONES PRINCIPALES
+   ======================================== */
+
+.acciones-header {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.btn-telefono,
+.btn-agendar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-telefono {
+  border: 1px solid #007d83;
+  color: #005666;
+  background-color: #ffffff;
+}
+
+.btn-telefono:hover {
+  background-color: #eaf5f4;
+}
+
+.btn-agendar {
+  background-color: #006b60;
+  color: #ffffff;
+  border: 1px solid #006b60;
+}
+
+.btn-agendar:hover {
+  background-color: #003d49;
+}
+
+/* ========================================
+   7. MENÚ DE NAVEGACIÓN
+   ======================================== */
+
+.menu-crp {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  padding: 0 0 8px;
+  color: #003d49;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.opcion-menu-crp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #003d49;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.opcion-menu-crp:hover {
+  background-color: #eaf5f4;
+  color: #006b60;
+}
+
+.menu-activo-crp {
+  background-color: #d6ebeb;
+  color: #006b60;
+  box-shadow: inset 0 -3px 0 #006b60;
+}
+
+.menu-abierto-crp {
+  background-color: #d6ebeb;
+  color: #006b60;
+}
+
+/* ========================================
+   8. MENÚS DESPLEGABLES
+   ======================================== */
+
+.menu-desplegable-crp {
+  position: relative;
+}
+
+.flecha-menu-crp {
+  display: inline-block;
+  font-size: 18px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.flecha-abierta-crp {
+  transform: rotate(180deg);
+}
+
+.submenu-crp {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  width: 270px;
+  max-width: calc(100vw - 32px);
+  max-height: 55vh;
+  overflow-y: auto;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background-color: #ffffff;
+  border: 1px solid #c5dad9;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 61, 73, 0.14);
+  z-index: 200;
+}
+
+.submenu-crp[hidden] {
+  display: none;
+}
+
+.submenu-crp li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.enlace-submenu-crp {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 14px;
+  background-color: transparent;
+  border: none;
+  border-radius: 6px;
+  color: #003d49;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.enlace-submenu-crp:hover {
+  background-color: #eaf5f4;
+  color: #006b60;
+}
+
+.menu-desplegable-crp:nth-last-child(-n+3)
+.submenu-crp {
+  left: auto;
+  right: 0;
+}
+
+.icono-externo-crp {
+  flex-shrink: 0;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.enlace-blog-crp {
+  text-decoration: none;
+}
+
+/* ========================================
+   9. BOTÓN DE MENÚ MÓVIL
+   ======================================== */
+
+.btn-menu-movil {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 16px;
+  background-color: #eaf5f4;
+  color: #003d49;
+  border: 1px solid #c5dad9;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-menu-movil span {
+  font-size: 21px;
+  line-height: 1;
+}
+
+/* ========================================
+   10. ACCESIBILIDAD
+   ======================================== */
+
+.contenedor-header-crp button:focus-visible,
+.contenedor-header-crp a:focus-visible {
+  outline: 3px solid #007d83;
+  outline-offset: 3px;
+}
+
+/* ========================================
+   11. ALTO CONTRASTE
+   ======================================== */
+
+.modo-alto-contraste .contenedor-header-crp,
+.modo-alto-contraste .barra-arriba,
+.modo-alto-contraste .header-crp,
+.modo-alto-contraste .submenu-crp,
+.modo-alto-contraste .buscador-header {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.modo-alto-contraste .contenedor-header-crp button,
+.modo-alto-contraste .contenedor-header-crp a {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.modo-alto-contraste .buscador-header input,
+.modo-alto-contraste .buscador-header input::placeholder {
+  color: #ffffff;
+}
+
+.modo-alto-contraste .btn-agendar,
+.modo-alto-contraste .btn-buscar-header,
+.modo-alto-contraste .indicador-contraste.activo {
+  background-color: #ffff00;
+  color: #000000;
+}
+
+.modo-alto-contraste .btn-telefono,
+.modo-alto-contraste .btn-menu-movil,
+.modo-alto-contraste .btn-accesibilidad {
+  border-color: #ffffff;
+}
+
+.modo-alto-contraste .opcion-menu-crp:hover,
+.modo-alto-contraste .enlace-submenu-crp:hover,
+.modo-alto-contraste .menu-activo-crp,
+.modo-alto-contraste .menu-abierto-crp {
+  background-color: #ffff00;
+  color: #000000;
+}
+
+.modo-alto-contraste .contenedor-header-crp
+button:focus-visible,
+.modo-alto-contraste .contenedor-header-crp
+a:focus-visible {
+  outline-color: #ffff00;
+}
+
+.modo-alto-contraste .buscador-header:focus-within {
+  outline: 2px solid #ffff00;
+}
+
+/* ========================================
+   12. PANTALLAS MEDIANAS
+   ======================================== */
+
+@media (max-width: 1150px) {
+
+  .header-contenido {
+    gap: 16px;
+  }
+
+  .logo-crp {
+    width: 180px;
+    height: 65px;
+  }
+
+  .acciones-header {
+    gap: 10px;
+  }
+
+  .btn-telefono,
+  .btn-agendar {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .menu-crp {
+    gap: 12px;
+  }
+
+}
+
+/* ========================================
+   13. TABLETS Y MENÚ COMPACTO
+   ======================================== */
+
+@media (max-width: 900px) {
+
+  .header-contenido {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .marca-crp {
+    order: 1;
+  }
+
+  .acciones-header {
+    order: 2;
+    margin-left: auto;
+  }
+
+  .buscador-header {
+    order: 3;
+    max-width: none;
+  }
+
+  .btn-menu-movil {
+    display: inline-flex;
+    order: 4;
+  }
+
+  .menu-crp {
+    display: none;
+  }
+
+  .menu-crp.menu-movil-abierto {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+    max-height: 48vh;
+    overflow-y: auto;
+    padding: 8px 3px 14px;
+  }
+
+  .menu-desplegable-crp {
+    width: 100%;
+  }
+
+  .opcion-menu-crp {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .submenu-crp {
+    position: static;
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    margin-top: 5px;
+    box-shadow: none;
+    background-color: #f4f8f8;
+  }
+
+}
+
+/* ========================================
+   14. CELULARES
+   ======================================== */
+
+@media (max-width: 600px) {
+
+  .barra-arriba {
+    padding: 4px 12px;
+  }
+
+  .barra-contenido {
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .enlace-emergencias-crp {
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  .barra-contenido .btn-accesibilidad {
+    font-size: 12px;
+    padding: 5px 7px;
+    gap: 5px;
+  }
+
+  .header-crp {
+    padding: 0 12px;
+  }
+
+  .header-contenido {
+    gap: 10px;
+    padding: 8px 0;
+  }
+
+  .logo-crp {
+    width: 145px;
+    height: 52px;
+  }
+
+  .acciones-header {
+    margin-left: auto;
+  }
+
+  .btn-telefono {
+    display: none;
+  }
+
+  .btn-agendar {
+    min-height: 44px;
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+
+  .buscador-header {
+    flex-basis: 60%;
+  }
+
+  .buscador-header input {
+    font-size: 14px;
+    padding-left: 8px;
+  }
+
+  .btn-menu-movil {
+    padding: 9px 11px;
+    font-size: 13px;
+  }
+
+  .menu-crp.menu-movil-abierto {
+    max-height: 42vh;
+  }
+
+}
+
+/* ========================================
+   15. PANTALLAS MUY PEQUEÑAS
+   ======================================== */
+
+@media (max-width: 360px) {
+
+  .logo-crp {
+    width: 125px;
+  }
+
+  .barra-contenido {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .buscador-header {
+    flex-basis: 100%;
+  }
+
+  .btn-menu-movil {
+    width: 100%;
+  }
+
+}
+
+/* ========================================
+   16. REDUCCIÓN DE ANIMACIONES
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .contenedor-header-crp *,
+  .contenedor-header-crp *::before,
+  .contenedor-header-crp *::after {
+    transition: none;
+    animation: none;
+  }
+
+}

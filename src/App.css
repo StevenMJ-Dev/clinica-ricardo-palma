@@ -1,0 +1,340 @@
+/* ========================================
+   1. CONTENEDOR GENERAL
+   ======================================== */
+
+.pagina-crp {
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+/* ========================================
+   2. PÁGINA DE RESERVAS
+   ======================================== */
+
+.apartado-reserva-figma {
+  max-width: 1200px;
+  margin: 28px auto 60px;
+  padding: 0 24px;
+  box-sizing: border-box;
+  scroll-margin-top: 220px;
+}
+
+/* ========================================
+   3. BOTÓN VOLVER AL INICIO
+   ======================================== */
+
+.btn-volver-inicio {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  color: #006b60;
+  border: 1px solid #006b60;
+  border-radius: 8px;
+  padding: 11px 18px;
+  margin-bottom: 20px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.btn-volver-inicio:hover {
+  background-color: #006b60;
+  color: #ffffff;
+}
+
+.btn-volver-inicio:focus-visible {
+  outline: 3px solid #006b60;
+  outline-offset: 3px;
+}
+
+/* ========================================
+   4. CABECERA DE RESERVAS
+   ======================================== */
+
+.cabecera-reserva-azul {
+  background-color: #003d49;
+  color: #ffffff;
+  border: 1px solid #003d49;
+  border-radius: 12px 12px 0 0;
+  padding: 26px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  scroll-margin-top: 220px;
+}
+
+.cabecera-reserva-azul h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.cabecera-reserva-azul p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d6ebeb;
+}
+
+/* IDENTIFICACIÓN DE LA CLÍNICA */
+
+.badge-clinica-azul {
+  background-color: #ffffff;
+  color: #006b60;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ========================================
+   5. CONTENIDO DE RESERVAS
+   ======================================== */
+
+.cuerpo-reserva-caja {
+  background-color: #f4f8f8;
+  border: 1px solid #d5e5e4;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  padding: 24px;
+}
+
+/* ========================================
+   6. DISTRIBUCIÓN GENERAL
+   ======================================== */
+
+.layout-reserva-lado {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 30px;
+  margin-top: 24px;
+  align-items: start;
+}
+
+/* ========================================
+   7. CUADRÍCULA DE MÉDICOS
+   ======================================== */
+
+.lista-doctores-col {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+  min-width: 0;
+}
+
+.lista-doctores-col > * {
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+/* MENSAJES DE CARGA Y SIN RESULTADOS */
+
+.lista-doctores-col > .card-doc:only-child:not(:has(button)) {
+  grid-column: 1 / -1;
+}
+
+/* ========================================
+   8. PANEL DE CONFIRMACIÓN DE CITA
+   ======================================== */
+
+.columna-tu-cita {
+  position: static;
+  width: 100%;
+  max-width: 700px;
+  min-width: 0;
+  margin: 0 auto;
+  scroll-margin-top: 220px;
+}
+
+/* ========================================
+   9. MODO DE ALTO CONTRASTE
+   ======================================== */
+
+body.modo-alto-contraste,
+.modo-alto-contraste .pagina-crp {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.modo-alto-contraste .apartado-reserva-figma {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* CABECERA DE RESERVAS */
+
+.modo-alto-contraste .cabecera-reserva-azul {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.modo-alto-contraste .cabecera-reserva-azul h2,
+.modo-alto-contraste .cabecera-reserva-azul p {
+  color: #ffffff;
+}
+
+/* IDENTIFICACIÓN DE LA CLÍNICA */
+
+.modo-alto-contraste .badge-clinica-azul {
+  background-color: #000000;
+  color: #ffff00;
+  border: 1px solid #ffff00;
+}
+
+/* CONTENEDOR DE RESERVAS */
+
+.modo-alto-contraste .cuerpo-reserva-caja {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  border-top: none;
+}
+
+.modo-alto-contraste .layout-reserva-lado,
+.modo-alto-contraste .lista-doctores-col,
+.modo-alto-contraste .columna-tu-cita {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* BOTÓN VOLVER */
+
+.modo-alto-contraste .btn-volver-inicio {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.modo-alto-contraste .btn-volver-inicio:hover {
+  background-color: #ffff00;
+  color: #000000;
+  border-color: #ffff00;
+}
+
+.modo-alto-contraste .btn-volver-inicio:focus-visible {
+  outline: 3px solid #ffff00;
+  outline-offset: 3px;
+}
+
+/* MENSAJES DE CARGA Y SIN RESULTADOS */
+
+.modo-alto-contraste
+.lista-doctores-col > .card-doc:only-child:not(:has(button)) {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+/* ========================================
+   10. RESPONSIVE - TABLETS
+   ======================================== */
+
+@media (max-width: 1000px) {
+
+  .lista-doctores-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 840px) {
+
+  .apartado-reserva-figma {
+    margin-top: 20px;
+    padding: 0 16px;
+  }
+
+  .cabecera-reserva-azul {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+  }
+
+  .layout-reserva-lado {
+    gap: 24px;
+  }
+
+  .cuerpo-reserva-caja {
+    padding: 18px;
+  }
+}
+
+/* ========================================
+   11. RESPONSIVE - CELULARES
+   ======================================== */
+
+@media (max-width: 650px) {
+
+  .lista-doctores-col {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .apartado-reserva-figma,
+  .cabecera-reserva-azul,
+  .columna-tu-cita {
+    scroll-margin-top: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .apartado-reserva-figma {
+    padding: 0 12px;
+    margin-bottom: 35px;
+  }
+
+  .cabecera-reserva-azul {
+    padding: 20px 16px;
+  }
+
+  .cabecera-reserva-azul h2 {
+    font-size: 22px;
+  }
+
+  .cabecera-reserva-azul p {
+    font-size: 14px;
+  }
+
+  .badge-clinica-azul {
+    font-size: 11px;
+    white-space: normal;
+  }
+
+  .cuerpo-reserva-caja {
+    padding: 12px;
+  }
+
+  .layout-reserva-lado {
+    margin-top: 16px;
+    gap: 16px;
+  }
+
+  .btn-volver-inicio {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+}
+
+/* ========================================
+   12. REDUCCIÓN DE ANIMACIONES
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .btn-volver-inicio {
+    transition: none;
+  }
+}

@@ -1,0 +1,284 @@
+
+/* ========================================
+   1. CONTENEDOR PRINCIPAL
+   ======================================== */
+
+.footer-crp {
+  background-color: #003d49;
+  color: #ffffff;
+  margin-top: 40px;
+  padding: 48px 24px 24px;
+}
+
+.footer-contenido-crp {
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   2. DISTRIBUCIÓN DE COLUMNAS
+   ======================================== */
+
+.footer-grid-crp {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+  padding-bottom: 36px;
+}
+
+.footer-columna-crp {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-columna-crp h2 {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.footer-columna-crp p {
+  color: #d6ebeb;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   3. LOGO E IDENTIDAD
+   ======================================== */
+
+.footer-marca-crp {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.footer-logo-crp {
+  width: 160px;
+  max-width: 100%;
+  height: 60px;
+  object-fit: contain;
+  display: block;
+}
+
+.footer-columna-crp .footer-eslogan-crp {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-top: 6px;
+}
+
+/* ========================================
+   4. ENLACES Y CONTACTO
+   ======================================== */
+
+.footer-columna-crp a,
+.footer-enlace-crp {
+  color: #d6ebeb;
+  font-size: 14px;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  overflow-wrap: anywhere;
+}
+
+.footer-enlace-crp {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.footer-columna-crp a:hover,
+.footer-enlace-crp:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ========================================
+   5. HORARIOS
+   ======================================== */
+
+.footer-horario-crp {
+  margin-bottom: 8px;
+}
+
+.footer-horario-crp strong {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* ========================================
+   6. BOTÓN AGENDAR CITA
+   ======================================== */
+
+.footer-btn-agendar {
+  background-color: #007d83;
+  color: #ffffff;
+  border: 1px solid #76c8c8;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.footer-btn-agendar:hover {
+  background-color: #ffffff;
+  color: #003d49;
+}
+
+/* ========================================
+   7. INFORMACIÓN LEGAL
+   ======================================== */
+
+.footer-legal-crp {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px 32px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.footer-legal-crp span {
+  color: #d6ebeb;
+  font-size: 13px;
+}
+
+/* ========================================
+   8. COPYRIGHT
+   ======================================== */
+
+.footer-inferior-crp {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding-top: 22px;
+}
+
+.footer-inferior-crp p {
+  color: #d6ebeb;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 8px;
+}
+
+.footer-inferior-crp .footer-academico-crp {
+  font-size: 12px;
+}
+
+/* ========================================
+   9. ACCESIBILIDAD
+   ======================================== */
+
+.footer-crp a:focus-visible,
+.footer-crp button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 5px;
+}
+
+.modo-alto-contraste .footer-crp {
+  background-color: #000000;
+  color: #ffffff;
+  border-top: 2px solid #ffffff;
+}
+
+.modo-alto-contraste .footer-crp p,
+.modo-alto-contraste .footer-crp h2,
+.modo-alto-contraste .footer-crp strong,
+.modo-alto-contraste .footer-crp span,
+.modo-alto-contraste .footer-crp a,
+.modo-alto-contraste .footer-enlace-crp {
+  color: #ffffff;
+}
+
+.modo-alto-contraste .footer-btn-agendar {
+  background-color: #ffff00;
+  color: #000000;
+  border-color: #ffff00;
+}
+
+.modo-alto-contraste .footer-crp a:focus-visible,
+.modo-alto-contraste .footer-crp button:focus-visible {
+  outline-color: #ffff00;
+}
+
+/* ========================================
+   10. RESPONSIVE - TABLETS
+   ======================================== */
+
+@media (max-width: 900px) {
+
+  .footer-grid-crp {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+}
+
+/* ========================================
+   11. RESPONSIVE - CELULARES
+   ======================================== */
+
+@media (max-width: 540px) {
+
+  .footer-crp {
+    padding: 32px 20px 20px;
+  }
+
+  .footer-grid-crp {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-columna-crp {
+    padding-bottom: 22px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .footer-columna-crp:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .footer-btn-agendar {
+    width: 100%;
+  }
+
+  .footer-legal-crp {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+}
+
+/* ========================================
+   12. REDUCCIÓN DE ANIMACIONES
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .footer-crp a,
+  .footer-crp button {
+    transition: none;
+  }
+
+}

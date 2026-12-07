@@ -1,0 +1,502 @@
+
+/* ========================================
+   1. CONTENEDOR GENERAL
+   ======================================== */
+
+.pagina-especialidades {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 24px 50px;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   2. CABECERA
+   ======================================== */
+
+.cabecera-especialidades {
+  background-color: #d6ebeb;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 40px 32px;
+  margin: 24px 0 30px;
+  text-align: center;
+}
+
+.cabecera-especialidades h1 {
+  margin: 0 0 14px;
+  font-size: 36px;
+  font-weight: 700;
+  color: #005666;
+}
+
+.cabecera-especialidades p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #334155;
+}
+
+/* ========================================
+   3. BUSCADOR DE ESPECIALIDADES
+   ======================================== */
+
+.buscador-especialidades {
+  max-width: 650px;
+  margin: 0 auto 24px;
+}
+
+.buscador-especialidades label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #003d49;
+}
+
+.campo-busqueda-especialidad {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.campo-busqueda-especialidad input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 15px 18px;
+  border: 1px solid #c5dad9;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #003d49;
+  font-family: inherit;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.campo-busqueda-especialidad input:focus {
+  outline: 2px solid #006b60;
+  outline-offset: 2px;
+  border-color: #006b60;
+  box-shadow: 0 0 0 3px rgba(0, 107, 96, 0.15);
+}
+
+.campo-busqueda-especialidad input::placeholder {
+  color: #64748b;
+  opacity: 1;
+}
+
+.btn-limpiar-especialidad {
+  background-color: #eaf5f4;
+  color: #006b60;
+  border: 1px solid #c5dad9;
+  border-radius: 8px;
+  padding: 14px 18px;
+  min-height: 44px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.btn-limpiar-especialidad:hover {
+  background-color: #006b60;
+  color: #ffffff;
+}
+
+/* ========================================
+   4. CONTADOR DE RESULTADOS
+   ======================================== */
+
+.contador-especialidades {
+  margin: 0 0 20px;
+  color: #526b70;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ========================================
+   5. GRID DE ESPECIALIDADES
+   ======================================== */
+
+.grid-especialidades {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* ========================================
+   6. TARJETAS DE ESPECIALIDADES
+   ======================================== */
+
+.tarjeta-especialidad {
+  background-color: #ffffff;
+  border: 1px solid #d5e5e4;
+  border-radius: 12px;
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 61, 73, 0.05);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease,
+              border-color 0.2s ease;
+}
+
+.tarjeta-especialidad:hover {
+  transform: translateY(-4px);
+  border-color: #00858a;
+  box-shadow: 0 6px 18px rgba(0, 61, 73, 0.10);
+}
+
+.icono-especialidad {
+  width: 72px;
+  height: 72px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background-color: #d6ebeb;
+  color: #006b60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  line-height: 1;
+  margin-bottom: 18px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.tarjeta-especialidad h2 {
+  margin: 0 0 12px;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #005666;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta-especialidad p {
+  margin: 0 0 24px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #526b70;
+}
+
+/* ========================================
+   7. BOTÓN VER MÉDICOS
+   ======================================== */
+
+.btn-ver-medicos {
+  margin-top: auto;
+  background-color: #006b60;
+  color: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 13px 22px;
+  min-height: 44px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.btn-ver-medicos:hover {
+  background-color: #003d49;
+}
+
+/* ========================================
+   8. MENSAJE SIN RESULTADOS
+   ======================================== */
+
+.sin-especialidades {
+  background-color: #f4f8f8;
+  border: 1px solid #d5e5e4;
+  border-radius: 12px;
+  padding: 45px 24px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.icono-sin-resultados {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 20px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background-color: #d6ebeb;
+  color: #006b60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 44px;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
+.sin-especialidades h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  color: #005666;
+}
+
+.sin-especialidades p {
+  margin: 0 0 16px;
+  color: #526b70;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.sin-especialidades .btn-ver-medicos {
+  margin-top: 8px;
+}
+
+/* ========================================
+   9. ACCESIBILIDAD
+   ======================================== */
+
+.btn-ver-medicos:focus-visible,
+.btn-limpiar-especialidad:focus-visible,
+.pagina-especialidades .btn-volver-inicio:focus-visible {
+  outline: 3px solid #003d49;
+  outline-offset: 4px;
+}
+
+/* ========================================
+   10. RESPONSIVE - TABLETS
+   ======================================== */
+
+@media (max-width: 820px) {
+
+  .pagina-especialidades {
+    padding: 24px 16px 40px;
+  }
+
+  .grid-especialidades {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .cabecera-especialidades {
+    padding: 32px 24px;
+  }
+
+  .cabecera-especialidades h1 {
+    font-size: 30px;
+  }
+
+  .tarjeta-especialidad {
+    padding: 24px 20px;
+  }
+}
+
+/* ========================================
+   11. RESPONSIVE - CELULARES
+   ======================================== */
+
+@media (max-width: 480px) {
+
+  .pagina-especialidades {
+    padding: 20px 12px 32px;
+  }
+
+  .cabecera-especialidades {
+    padding: 28px 18px;
+  }
+
+  .cabecera-especialidades h1 {
+    font-size: 26px;
+  }
+
+  .cabecera-especialidades p {
+    font-size: 14px;
+  }
+
+  .grid-especialidades {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .campo-busqueda-especialidad {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-limpiar-especialidad,
+  .btn-ver-medicos {
+    width: 100%;
+  }
+
+  .tarjeta-especialidad h2 {
+    font-size: 19px;
+  }
+
+  .icono-especialidad {
+    width: 64px;
+    height: 64px;
+    font-size: 30px;
+  }
+
+  .sin-especialidades {
+    padding: 30px 18px;
+  }
+}
+
+/* ========================================
+   12. REDUCCIÓN DE ANIMACIONES
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .tarjeta-especialidad,
+  .btn-ver-medicos,
+  .btn-limpiar-especialidad,
+  .campo-busqueda-especialidad input {
+    transition: none;
+  }
+
+  .tarjeta-especialidad:hover {
+    transform: none;
+  }
+}
+
+/* ========================================
+   13. MODO DE ALTO CONTRASTE
+   ======================================== */
+
+.modo-alto-contraste .pagina-especialidades {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* CABECERA */
+
+.modo-alto-contraste .pagina-especialidades .cabecera-especialidades {
+  background-color: #000000;
+  border-color: #ffffff;
+}
+
+.modo-alto-contraste .pagina-especialidades .cabecera-especialidades h1 {
+  color: #ffffff;
+}
+
+.modo-alto-contraste .pagina-especialidades .cabecera-especialidades p {
+  color: #ffffff;
+}
+
+/* BUSCADOR Y CONTADOR */
+
+.modo-alto-contraste .pagina-especialidades .buscador-especialidades label,
+.modo-alto-contraste .pagina-especialidades .contador-especialidades {
+  color: #ffffff;
+}
+
+.modo-alto-contraste .pagina-especialidades .campo-busqueda-especialidad input {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+  color-scheme: dark;
+  box-shadow: none;
+}
+
+.modo-alto-contraste .pagina-especialidades .campo-busqueda-especialidad input::placeholder {
+  color: #d9d9d9;
+  opacity: 1;
+}
+
+.modo-alto-contraste .pagina-especialidades .campo-busqueda-especialidad input:focus {
+  border-color: #ffff00;
+  outline: 2px solid #ffff00;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+/* TARJETAS */
+
+.modo-alto-contraste .pagina-especialidades .tarjeta-especialidad {
+  background-color: #000000;
+  border-color: #ffffff;
+  box-shadow: none;
+}
+
+.modo-alto-contraste .pagina-especialidades .tarjeta-especialidad:hover,
+.modo-alto-contraste .pagina-especialidades .tarjeta-especialidad:focus-within {
+  border-color: #ffff00;
+  box-shadow: none;
+}
+
+.modo-alto-contraste .pagina-especialidades .tarjeta-especialidad h2,
+.modo-alto-contraste .pagina-especialidades .tarjeta-especialidad p {
+  color: #ffffff;
+}
+
+/* ICONOS */
+
+.modo-alto-contraste .pagina-especialidades .icono-especialidad,
+.modo-alto-contraste .pagina-especialidades .icono-sin-resultados {
+  background-color: #000000;
+  color: #ffff00;
+  border-color: #ffff00;
+}
+
+/* BOTONES */
+
+.modo-alto-contraste .pagina-especialidades .btn-ver-medicos,
+.modo-alto-contraste .pagina-especialidades .btn-limpiar-especialidad {
+  background-color: #ffff00;
+  color: #000000;
+  border-color: #ffff00;
+}
+
+.modo-alto-contraste .pagina-especialidades .btn-ver-medicos:hover,
+.modo-alto-contraste .pagina-especialidades .btn-limpiar-especialidad:hover {
+  background-color: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+/* BOTÓN VOLVER AL INICIO */
+
+.modo-alto-contraste .pagina-especialidades .btn-volver-inicio {
+  background-color: #000000;
+  color: #ffff00;
+  border: 1px solid #ffff00;
+  min-height: 44px;
+}
+
+.modo-alto-contraste .pagina-especialidades .btn-volver-inicio:hover {
+  background-color: #ffff00;
+  color: #000000;
+}
+
+/* MENSAJE SIN RESULTADOS */
+
+.modo-alto-contraste .pagina-especialidades .sin-especialidades {
+  background-color: #000000;
+  border-color: #ffffff;
+}
+
+.modo-alto-contraste .pagina-especialidades .sin-especialidades h3 {
+  color: #ffff00;
+}
+
+.modo-alto-contraste .pagina-especialidades .sin-especialidades p {
+  color: #ffffff;
+}
+
+/* NAVEGACIÓN CON TECLADO */
+
+.modo-alto-contraste .pagina-especialidades .btn-ver-medicos:focus-visible,
+.modo-alto-contraste .pagina-especialidades .btn-limpiar-especialidad:focus-visible,
+.modo-alto-contraste .pagina-especialidades .btn-volver-inicio:focus-visible {
+  outline: 3px solid #ffff00;
+  outline-offset: 4px;
+}

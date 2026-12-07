@@ -1,0 +1,698 @@
+
+/* FONDO DE LA VENTANA MODAL */
+
+.modal-reserva-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background-color: rgba(0, 35, 43, 0.65);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* VENTANA MODAL */
+
+.modal-reserva {
+  width: 100%;
+  max-width: 580px;
+  max-height: 92vh;
+  background-color: #ffffff;
+  border: 1px solid #c5dad9;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 35, 43, 0.25);
+  animation: aparecerReserva 0.25s ease;
+}
+
+/* CABECERA DEL MODAL */
+
+.modal-reserva-header {
+  background-color: #003d49;
+  color: #ffffff;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.modal-reserva-header h2 {
+  margin: 0 0 5px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.modal-reserva-header p {
+  margin: 0;
+  color: #d6ebeb;
+  font-size: 13px;
+}
+
+/* BOTÓN CERRAR */
+
+.btn-cerrar-reserva {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border: 1px solid #8bb9bd;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 25px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.btn-cerrar-reserva:hover {
+  background-color: #006b60;
+}
+
+/* CONTENIDO DEL MODAL */
+
+.modal-reserva-contenido {
+  padding: 24px;
+  overflow-y: auto;
+  min-height: 0;
+  overscroll-behavior: contain;
+}
+
+/* INDICADOR DE PROGRESO */
+
+.pasos-reserva {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.paso-reserva {
+  min-width: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  text-align: center;
+}
+
+.paso-reserva span {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #edf3f3;
+  color: #526b70;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.paso-reserva p {
+  margin: 0;
+  color: #526b70;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.paso-reserva.completado span {
+  background-color: #006b60;
+  color: #ffffff;
+}
+
+.paso-reserva.activo span {
+  background-color: #007d83;
+  color: #ffffff;
+  box-shadow: 0 0 0 4px #d6ebeb;
+}
+
+.paso-reserva.activo p,
+.paso-reserva.completado p {
+  color: #006b60;
+  font-weight: 600;
+}
+
+.linea-paso {
+  height: 2px;
+  flex: 1;
+  max-width: 85px;
+  margin-top: 17px;
+  background-color: #c5dad9;
+}
+
+/* TÍTULOS INTERNOS */
+
+.titulo-resumen-reserva {
+  margin: 0 0 12px;
+  color: #003d49;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* RESUMEN DE CITA */
+
+.resumen-caja {
+  background-color: #eaf5f4;
+  border: 1px solid #d5e5e4;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 22px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #003d49;
+}
+
+.resumen-caja p {
+  margin: 0 0 6px;
+}
+
+.resumen-caja p:last-child {
+  margin-bottom: 0;
+}
+
+.resumen-caja strong {
+  color: #006b60;
+}
+
+/* AVISO DE ADMISIÓN */
+
+.aviso-admision {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.aviso-admision p {
+  margin: 5px 0 0;
+}
+
+/* DESCRIPCIÓN DEL FORMULARIO */
+
+.descripcion-form-reserva {
+  margin: 0 0 18px;
+  color: #526b70;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* FORMULARIO */
+
+.form-cita {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* CAMPOS DEL FORMULARIO */
+
+.campo-reserva {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.campo-reserva label {
+  color: #003d49;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-cita input,
+.form-cita select {
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 14px;
+  border: 1px solid #c5dad9;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #ffffff;
+  color: #003d49;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.form-cita input::placeholder {
+  color: #64748b;
+}
+
+.form-cita select {
+  cursor: pointer;
+}
+
+/* ENFOQUE DE LOS CAMPOS */
+
+.form-cita input:focus,
+.form-cita select:focus {
+  outline: none;
+  border-color: #00a5aa;
+  box-shadow: 0 0 0 3px rgba(0, 165, 170, 0.15);
+}
+
+/* MENSAJE DE ERROR */
+
+.error-msg {
+  background-color: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* BOTONES DEL FORMULARIO */
+
+.fila-botones {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+/* BOTÓN CONFIRMAR */
+
+.btn-confirmar {
+  min-height: 44px;
+  padding: 12px 16px;
+  border: 1px solid #006b60;
+  border-radius: 8px;
+  background-color: #006b60;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-confirmar:hover {
+  background-color: #00564d;
+}
+
+/* BOTÓN CANCELAR */
+
+.btn-cancelar {
+  min-height: 44px;
+  padding: 12px 16px;
+  border: 1px solid #c5dad9;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #003d49;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-cancelar:hover {
+  background-color: #eaf5f4;
+  border-color: #006b60;
+}
+
+/* CONFIRMACIÓN EXITOSA */
+
+.cita-lista-box {
+  background-color: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.icono-reserva-exitosa {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: #dcfce7;
+  color: #166534;
+  font-size: 32px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+}
+
+.cita-lista-box > strong {
+  font-size: 21px;
+}
+
+.cita-lista-box > p {
+  margin: 10px 0 18px;
+}
+
+.datos-reserva-confirmada {
+  background-color: #ffffff;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 14px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.datos-reserva-confirmada p {
+  margin: 5px 0;
+}
+
+/* NUEVA RESERVA */
+
+.btn-otra {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 18px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #006b60;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-otra:hover {
+  background-color: #00564d;
+}
+
+/* AVISO DEL PROTOTIPO */
+
+.aviso-reserva-demo {
+  margin: 20px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #d5e5e4;
+  font-size: 11px;
+  color: #526b70;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* PANEL SIN CITA */
+
+.panel-reserva {
+  background-color: #ffffff;
+  border: 1px solid #d5e5e4;
+  border-top: 5px solid #006b60;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.panel-reserva h3 {
+  margin: 0 0 16px;
+  color: #003d49;
+  font-size: 20px;
+}
+
+/* ACCESIBILIDAD CON TECLADO */
+
+.modal-reserva button:focus-visible {
+  outline: 3px solid #006b60;
+  outline-offset: 3px;
+}
+
+.btn-cerrar-reserva:focus-visible {
+  outline-color: #ffffff !important;
+}
+
+/* ANIMACIÓN DEL MODAL */
+
+@keyframes aparecerReserva {
+
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+}
+
+/* MODO ALTO CONTRASTE */
+
+.modo-alto-contraste .modal-reserva,
+.modo-alto-contraste .modal-reserva-header,
+.modo-alto-contraste .resumen-caja,
+.modo-alto-contraste .cita-lista-box,
+.modo-alto-contraste .datos-reserva-confirmada,
+.modo-alto-contraste .aviso-admision,
+.modo-alto-contraste .error-msg {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.modo-alto-contraste .modal-reserva h2,
+.modo-alto-contraste .modal-reserva h3,
+.modo-alto-contraste .modal-reserva p,
+.modo-alto-contraste .modal-reserva label,
+.modo-alto-contraste .modal-reserva strong {
+  color: #ffffff;
+}
+
+.modo-alto-contraste .modal-reserva input,
+.modo-alto-contraste .modal-reserva select,
+.modo-alto-contraste .modal-reserva button {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.modo-alto-contraste .modal-reserva input::placeholder {
+  color: #ffffff;
+}
+
+.modo-alto-contraste .modal-reserva button:hover,
+.modo-alto-contraste .paso-reserva.activo span,
+.modo-alto-contraste .paso-reserva.completado span {
+  background-color: #ffff00;
+  color: #000000;
+}
+
+.modo-alto-contraste .modal-reserva :focus-visible {
+  outline: 3px solid #ffff00 !important;
+  outline-offset: 3px;
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .modal-reserva-overlay {
+    padding: 12px;
+  }
+
+  .modal-reserva {
+    max-height: 94vh;
+    border-radius: 12px;
+  }
+
+  .modal-reserva-header {
+    padding: 18px;
+  }
+
+  .modal-reserva-header h2 {
+    font-size: 18px;
+  }
+
+  .modal-reserva-contenido {
+    padding: 18px;
+  }
+
+  .paso-reserva {
+    min-width: 65px;
+  }
+
+  .paso-reserva p {
+    font-size: 11px;
+  }
+
+  .fila-botones {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+/* MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .modal-reserva,
+  .modal-reserva button,
+  .modal-reserva input,
+  .modal-reserva select {
+    animation: none;
+    transition: none;
+  }
+
+}
+
+/* ========================================
+   MEJORAS DE ACCESIBILIDAD - ALTO CONTRASTE
+   ======================================== */
+
+.modo-alto-contraste .modal-reserva-overlay {
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: none;
+}
+
+/* CABECERA DEL MODAL */
+
+.modo-alto-contraste .modal-reserva-header {
+  border-bottom: 1px solid #ffffff;
+}
+
+/* INDICADOR DE PROGRESO */
+
+.modo-alto-contraste .paso-reserva span {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.modo-alto-contraste .paso-reserva.completado span,
+.modo-alto-contraste .paso-reserva.activo span {
+  background-color: #ffff00;
+  color: #000000;
+  border-color: #ffff00;
+  box-shadow: none;
+}
+
+.modo-alto-contraste .paso-reserva.activo span {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.modo-alto-contraste .linea-paso {
+  background-color: #ffffff;
+}
+
+/* BOTONES PRINCIPALES */
+
+.modo-alto-contraste .modal-reserva .btn-confirmar,
+.modo-alto-contraste .modal-reserva .btn-otra {
+  background-color: #ffff00;
+  color: #000000;
+  border: 1px solid #ffff00;
+  font-weight: 700;
+}
+
+.modo-alto-contraste .modal-reserva .btn-confirmar:hover,
+.modo-alto-contraste .modal-reserva .btn-otra:hover {
+  background-color: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+/* BOTÓN DESHABILITADO */
+
+.modo-alto-contraste .modal-reserva .btn-confirmar:disabled {
+  background-color: #333333;
+  color: #cccccc;
+  border-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* BOTONES SECUNDARIOS */
+
+.modo-alto-contraste .modal-reserva .btn-cancelar,
+.modo-alto-contraste .modal-reserva .btn-cerrar-reserva {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.modo-alto-contraste .modal-reserva .btn-cancelar:hover,
+.modo-alto-contraste .modal-reserva .btn-cerrar-reserva:hover {
+  background-color: #ffff00;
+  color: #000000;
+  border-color: #ffff00;
+}
+
+/* CAMPOS DEL FORMULARIO */
+
+.modo-alto-contraste .form-cita input:focus,
+.modo-alto-contraste .form-cita select:focus {
+  border-color: #ffff00;
+  box-shadow: none;
+}
+
+.modo-alto-contraste .form-cita select {
+  color-scheme: dark;
+}
+
+/* MENSAJE DE ERROR */
+
+.modo-alto-contraste .modal-reserva .error-msg {
+  background-color: #000000;
+  color: #ff9999;
+  border: 2px solid #ff9999;
+}
+
+/* AVISO DE ADMISIÓN */
+
+.modo-alto-contraste .modal-reserva .aviso-admision {
+  background-color: #000000;
+  border: 2px solid #ffff00;
+}
+
+.modo-alto-contraste .aviso-admision strong,
+.modo-alto-contraste .aviso-admision p {
+  color: #ffff00;
+}
+
+/* CONFIRMACIÓN EXITOSA */
+
+.modo-alto-contraste .modal-reserva .cita-lista-box {
+  background-color: #000000;
+  border: 2px solid #ffff00;
+}
+
+.modo-alto-contraste .icono-reserva-exitosa {
+  background-color: #ffff00;
+  color: #000000;
+}
+
+.modo-alto-contraste .cita-lista-box > strong {
+  color: #ffff00;
+}
+
+/* PANEL SIN CITA SELECCIONADA */
+
+.modo-alto-contraste .panel-reserva {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  border-top: 5px solid #ffff00;
+}
+
+.modo-alto-contraste .panel-reserva h3,
+.modo-alto-contraste .panel-reserva p {
+  color: #ffffff;
+}
+
+/* AVISO DEL PROTOTIPO */
+
+.modo-alto-contraste .aviso-reserva-demo {
+  color: #ffffff;
+  border-color: #ffffff;
+}

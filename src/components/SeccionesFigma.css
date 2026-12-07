@@ -1,0 +1,624 @@
+/* ========================================
+   1. CONTENEDOR GENERAL
+   ======================================== */
+
+.contenedor-figma {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   2. BANNER PRINCIPAL
+   ======================================== */
+
+.hero-principal-crp {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  min-height: 360px;
+  background-color: #f4f8f8;
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 24px 0 42px;
+}
+
+.hero-texto-crp {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 42px;
+}
+
+.hero-texto-crp h1 {
+  margin: 0 0 20px;
+  font-size: clamp(30px, 3.5vw, 46px);
+  font-weight: 700;
+  color: #005666;
+  line-height: 1.2;
+}
+
+.hero-texto-crp h1 span {
+  display: block;
+  color: #007b80;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.hero-texto-crp p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #526b70;
+}
+
+.hero-imagen-crp {
+  position: relative;
+  min-height: 360px;
+}
+
+.hero-imagen-crp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-imagen-crp::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    #f4f8f8 0%,
+    transparent 20%
+  );
+  pointer-events: none;
+}
+
+/* ========================================
+   3. ACCESOS RÁPIDOS
+   ======================================== */
+
+.servicios-crp {
+  margin-bottom: 48px;
+}
+
+.titulo-servicios-crp {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #005666;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.subtitulo-servicios-crp {
+  margin: 0 0 30px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #526b70;
+}
+
+.grid-servicios-crp {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.tarjeta-servicio-crp {
+  background-color: #f4f8f8;
+  border: 1px solid #d5e5e4;
+  border-radius: 12px;
+  padding: 30px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.tarjeta-servicio-crp:hover,
+.tarjeta-servicio-crp:focus-within {
+  border-color: #007d83;
+  box-shadow: 0 5px 16px rgba(0, 61, 73, 0.08);
+}
+
+.icono-servicio-crp {
+  width: 64px;
+  height: 64px;
+  background-color: #d6ebeb;
+  color: #006b60;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.tarjeta-servicio-crp h3 {
+  margin: 0 0 12px;
+  font-size: 21px;
+  color: #005666;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.tarjeta-servicio-crp p {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #526b70;
+}
+
+.btn-servicio-crp {
+  margin-top: auto;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  background-color: #006b60;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 20px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease;
+}
+
+.btn-servicio-crp:hover {
+  background-color: #003d49;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* ========================================
+   4. ARTÍCULOS DE SALUD
+   ======================================== */
+
+.seccion-articulos-salud {
+  border-top: 1px solid #e1ebeb;
+  padding: 38px 0 52px;
+}
+
+.cabecera-articulos-salud {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cabecera-articulos-salud h2 {
+  margin: 0 0 12px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #005666;
+}
+
+.cabecera-articulos-salud p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #526b70;
+}
+
+.grid-articulos-salud {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+/* ========================================
+   5. TARJETAS DE ARTÍCULOS
+   ======================================== */
+
+.card-articulo {
+  background-color: #ffffff;
+  border: 1px solid #d5e5e4;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 3px 10px rgba(0, 61, 73, 0.05);
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.card-articulo:hover,
+.card-articulo:focus-within {
+  border-color: #007d83;
+  box-shadow: 0 6px 16px rgba(0, 61, 73, 0.1);
+}
+
+.articulo-imagen {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #d6ebeb;
+  overflow: hidden;
+}
+
+.articulo-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.articulo-imagen-alternativa {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #006b60;
+  font-weight: 600;
+}
+
+.articulo-imagen-alternativa span:first-child {
+  font-size: 48px;
+}
+
+.articulo-cuerpo {
+  padding: 24px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.articulo-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  color: #526b70;
+}
+
+.pill-cat {
+  background-color: #eaf5f4;
+  color: #006b60;
+  padding: 5px 12px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pill-cat.azul {
+  background-color: #d6ebeb;
+  color: #005666;
+}
+
+.card-articulo h3 {
+  margin: 0 0 14px;
+  font-size: 19px;
+  font-weight: 600;
+  color: #005666;
+  line-height: 1.5;
+}
+
+.card-articulo p {
+  margin: 0 0 24px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #334155;
+}
+
+/* ========================================
+   6. BOTÓN LEER ARTÍCULO
+   ======================================== */
+
+.btn-leer-articulo {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  align-self: flex-start;
+  margin-top: auto;
+  min-height: 44px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  background-color: #006b60;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease;
+}
+
+.btn-leer-articulo:hover {
+  background-color: #003d49;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* ========================================
+   7. VER TODOS LOS ARTÍCULOS
+   ======================================== */
+
+.acciones-articulos-salud {
+  display: flex;
+  justify-content: center;
+}
+
+.btn-todos-articulos {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding: 14px 24px;
+  background-color: #ffffff;
+  color: #006b60;
+  border: 1px solid #006b60;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.btn-todos-articulos:hover {
+  background-color: #006b60;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* ========================================
+   8. ACCESIBILIDAD
+   ======================================== */
+
+.btn-servicio-crp:focus-visible,
+.btn-leer-articulo:focus-visible,
+.btn-todos-articulos:focus-visible {
+  outline: 3px solid #003d49;
+  outline-offset: 4px;
+}
+
+/* ========================================
+   9. ALTO CONTRASTE
+   ======================================== */
+
+.modo-alto-contraste .hero-principal-crp,
+.modo-alto-contraste .tarjeta-servicio-crp,
+.modo-alto-contraste .card-articulo,
+.modo-alto-contraste .articulo-imagen-alternativa {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.modo-alto-contraste .contenedor-figma h1,
+.modo-alto-contraste .contenedor-figma h2,
+.modo-alto-contraste .contenedor-figma h3,
+.modo-alto-contraste .contenedor-figma p,
+.modo-alto-contraste .articulo-meta {
+  color: #ffffff;
+}
+
+.modo-alto-contraste .hero-texto-crp h1 span {
+  color: #ffff00;
+}
+
+.modo-alto-contraste .hero-imagen-crp::after {
+  display: none;
+}
+
+.modo-alto-contraste .icono-servicio-crp,
+.modo-alto-contraste .pill-cat,
+.modo-alto-contraste .pill-cat.azul {
+  background-color: #000000;
+  color: #ffff00;
+  border: 1px solid #ffff00;
+}
+
+.modo-alto-contraste .btn-servicio-crp,
+.modo-alto-contraste .btn-leer-articulo,
+.modo-alto-contraste .btn-todos-articulos {
+  background-color: #ffff00;
+  color: #000000;
+  border: 1px solid #ffff00;
+}
+
+.modo-alto-contraste .btn-servicio-crp:hover,
+.modo-alto-contraste .btn-leer-articulo:hover,
+.modo-alto-contraste .btn-todos-articulos:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.modo-alto-contraste .contenedor-figma
+button:focus-visible,
+.modo-alto-contraste .contenedor-figma
+a:focus-visible {
+  outline-color: #ffff00;
+}
+
+/* ========================================
+   10. RESPONSIVE - TABLETS
+   ======================================== */
+
+@media (max-width: 900px) {
+
+  .contenedor-figma {
+    padding: 0 20px;
+  }
+
+  .hero-principal-crp {
+    grid-template-columns: 1fr 1fr;
+    min-height: 300px;
+  }
+
+  .hero-texto-crp {
+    padding: 30px;
+  }
+
+  .hero-imagen-crp {
+    min-height: 300px;
+  }
+
+  .grid-servicios-crp {
+    gap: 16px;
+  }
+
+  .tarjeta-servicio-crp {
+    padding: 24px 18px;
+  }
+
+  .tarjeta-servicio-crp h3 {
+    font-size: 18px;
+  }
+
+  .tarjeta-servicio-crp p {
+    font-size: 15px;
+  }
+
+  .grid-articulos-salud {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* ========================================
+   11. RESPONSIVE - CELULARES
+   ======================================== */
+
+@media (max-width: 650px) {
+
+  .contenedor-figma {
+    padding: 0 16px;
+  }
+
+  .hero-principal-crp {
+    grid-template-columns: 1fr;
+    margin: 16px 0 32px;
+  }
+
+  .hero-texto-crp {
+    padding: 28px 24px;
+  }
+
+  .hero-texto-crp h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+  }
+
+  .hero-texto-crp p {
+    font-size: 16px;
+  }
+
+  .hero-imagen-crp {
+    min-height: 0;
+  }
+
+  .hero-imagen-crp img {
+    height: 250px;
+  }
+
+  .hero-imagen-crp::after {
+    background: linear-gradient(
+      to bottom,
+      #f4f8f8 0%,
+      transparent 15%
+    );
+  }
+
+  .titulo-servicios-crp,
+  .cabecera-articulos-salud h2 {
+    font-size: 25px;
+  }
+
+  .grid-servicios-crp,
+  .grid-articulos-salud {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .tarjeta-servicio-crp {
+    padding: 24px;
+  }
+
+  .tarjeta-servicio-crp h3 {
+    font-size: 20px;
+  }
+
+  .servicios-crp {
+    margin-bottom: 32px;
+  }
+
+  .seccion-articulos-salud {
+    padding: 30px 0 40px;
+  }
+
+  .articulo-cuerpo {
+    padding: 20px;
+  }
+
+  .btn-servicio-crp,
+  .btn-leer-articulo,
+  .btn-todos-articulos {
+    width: 100%;
+  }
+}
+
+/* ========================================
+   12. REDUCCIÓN DE ANIMACIONES
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .tarjeta-servicio-crp,
+  .card-articulo,
+  .btn-servicio-crp,
+  .btn-leer-articulo,
+  .btn-todos-articulos {
+    transition: none;
+  }
+}
+/* CORRECCIÓN DEL MODO DE ALTO CONTRASTE */
+
+body.modo-alto-contraste,
+.modo-alto-contraste #root,
+.modo-alto-contraste .pagina-crp,
+.modo-alto-contraste .contenedor-figma,
+.modo-alto-contraste .servicios-crp,
+.modo-alto-contraste .seccion-articulos-salud {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.modo-alto-contraste .titulo-servicios-crp,
+.modo-alto-contraste .subtitulo-servicios-crp,
+.modo-alto-contraste .cabecera-articulos-salud h2,
+.modo-alto-contraste .cabecera-articulos-salud p {
+  color: #ffffff;
+}
+
+.modo-alto-contraste .btn-agendar {
+  background-color: #ffff00;
+  color: #000000;
+  border: 1px solid #ffff00;
+}
+
+.modo-alto-contraste .btn-agendar:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.modo-alto-contraste .btn-agendar:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+}
